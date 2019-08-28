@@ -1,3 +1,5 @@
+*1999-07-07*
+
 ## Background
 A modern orienteering event organization is based upon different part of electronic equipment and computer software. All with its own possibilities to communicate with each other.
 The growing usage for Internet-based entry, result and analysis system will give the opportunity to exchange information between competitor, club, organizer and even between national federations without manual punching.
@@ -32,6 +34,9 @@ The major tasks for this project is
 * Create a syntax and data structure for transferring of messages
 * Inform the world wide orienteering society and take care of comments and suggestions
 
-IOF Technology Development Committee
-Orienteering Interface Standards Project
-Stefan Nordmark
+
+*IOF Technology Development Committee*
+
+*Orienteering Interface Standards Project*
+
+*Stefan Nordmark*
