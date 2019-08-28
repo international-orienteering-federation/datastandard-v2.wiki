@@ -7,7 +7,7 @@
 * [Organization of Work](Organization-of-Work)
 
 ### History
-* [News 2002](News 2002)
+* [News 2002](News-2002)
 
 ### Previous 
 
