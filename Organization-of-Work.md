@@ -1,4 +1,4 @@
-> ⚠️ **WARNING:** this page refers to an outdated version of the data standard. [Find here](https://github.com/international-orienteering-federation/datastandard-v3) the latest version
+> ⚠️ **WARNING:** this page refers to an outdated version of the data standard.
 
 Currently there is no formal organization that develop the standards. It develops 'on demand' as current projects need - and uses - the standard. A 'de facto' group consisting of Finn Arildsen and Kell Sønnichsen are maintaining the standards.
 
